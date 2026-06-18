@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.2/color-thief.umd.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+
+      <!-- 프로필 영역 -->
+      <header class="profile">
+        <img
+          class="profile__photo"
+          src="img/IMG_0659 복사본.JPG"
+          alt="프로필 사진"
+          crossorigin="anonymous"
+        />
+        <section class="profile__content" aria-label="소개">
+          <p class="profile__role">Frontend Developer & Visual Designer</p>
+          <h1>KimHeerin</h1>
+          <p class="profile__intro">
+            브랜드의 분위기와 사용자의 흐름을 함께 설계하며, 감각적인 웹
+            경험과 인터랙티브 포트폴리오를 만듭니다.
+          </p>
+          <div class="career" aria-label="경력 정보">
+            <div class="career__item"><strong>5+</strong><span>Years Experience</span></div>
+            <div class="career__item"><strong>32</strong><span>Completed Projects</span></div>
+            <div class="career__item"><strong>Seoul</strong><span>Based in Korea</span></div>
+          </div>
+        </section>
+      </header>
+
+      <!-- 작품 그리드 -->
+      <section class="works" aria-label="작품 목록">
+        <div class="works__header">
+          <h2>Selected Works</h2>
+          <p>작품을 클릭하면 상세 모달이 열립니다.</p>
+        </div>
+
+        <div class="gallery" id="gallery">
+
+          <!--
+            ══════════════════════════════════════════════════════
+            이미지 교체 방법
+            ══════════════════════════════════════════════════════
+            썸네일  → <img src="img/thumb-01.jpg"> 의 경로를 바꾸세요
+                      권장 크기: 800×800px (1:1 정사각형)
+
+            상세    → data-detail-image="img/detail-01.jpg" 를 바꾸세요
+                      권장 가로폭: 1200px / 세로 제한 없음 (스크롤)
+                      비워두면(="") 썸네일 이미지를 상세에도 사용합니다
+
+            파일 위치 예시:
+              img/
+                thumb-01.jpg
+                detail-01.jpg
+                thumb-02.jpg
+                detail-02.jpg
+                ...
+            ══════════════════════════════════════════════════════
+          -->
+
+          <!-- 작품 01 ─────────────────────────────── -->
+          <button class="work-card" type="button"
+            data-title="Editorial Branding"
+            data-desc="잡지형 브랜드 캠페인을 위한 비주얼 시스템과 웹 랜딩 페이지입니다."
+            data-detail="타이포그래피, 컬러 팔레트, 이미지 톤을 하나의 흐름으로 묶어 브랜드가 가진 날카로운 분위기를 웹에서 전달했습니다. 상세 페이지에서는 캠페인 콘셉트, 주요 화면 구성, 모바일 반응형 설계 과정을 스크롤로 확인할 수 있도록 구성했습니다."
+            data-detail-image="img/WQhzUYS4e34KSUwW.7DruVbsdWMNEZVSe.Artboard 1@2x-100.jpg">
+            <img src="img/홍베리 로고 복사본.png" alt="Editorial Branding" crossorigin="anonymous" />
+          </button>
+
+          <!-- 작품 02 ─────────────────────────────── -->
+          <button class="work-card" type="button"
+            data-title="Gallery Website"
+            data-desc="작품 감상 경험을 중심으로 구성한 미니멀 갤러리 웹사이트입니다."
+            data-detail="이미지가 페이지의 중심이 되도록 여백과 그리드 간격을 섬세하게 조정했습니다. 전시 소개, 작가 노트, 작품별 상세 정보가 자연스럽게 이어지도록 스크롤 구조를 설계했습니다."
+            data-detail-image="img/detail-02.jpg">
+            <img src="img/thumb-02.jpg" alt="Gallery Website" crossorigin="anonymous" />
+          </button>
+
+          <!-- 작품 03 ─────────────────────────────── -->
+          <button class="work-card" type="button"
+            data-title="Product Story"
+            data-desc="제품의 소재와 사용 장면을 감각적으로 보여주는 콘텐츠 페이지입니다."
+            data-detail="제품의 질감, 컬러, 사용 장면을 짧은 섹션 단위로 나누어 사용자가 빠르게 이해할 수 있게 만들었습니다. 구매 전환보다 브랜드 경험을 우선으로 한 프로젝트입니다."
+            data-detail-image="img/detail-03.jpg">
+            <img src="img/thumb-03.jpg" alt="Product Story" crossorigin="anonymous" />
+          </button>
+
+          <!-- 작품 04 ─────────────────────────────── -->
+          <button class="work-card" type="button"
+            data-title="Music Visual"
+            data-desc="앨범 발매 프로모션을 위한 인터랙티브 비주얼 아카이브입니다."
+            data-detail="사운드의 리듬감을 시각적으로 표현하기 위해 강한 색 대비와 움직임을 가진 레이아웃을 적용했습니다. SNS 공유 이미지와 웹 아카이브가 같은 톤으로 연결되도록 디자인했습니다."
+            data-detail-image="img/detail-04.jpg">
+            <img src="img/thumb-04.jpg" alt="Music Visual" crossorigin="anonymous" />
+          </button>
+
+          <!-- 작품 05 ─────────────────────────────── -->
+          <button class="work-card" type="button"
+            data-title="Cafe Identity"
+            data-desc="로컬 카페의 공간감과 메뉴 이미지를 살린 브랜드 페이지입니다."
+            data-detail="방문 전에도 공간의 온도를 느낄 수 있도록 메뉴, 인테리어, 위치 정보를 차분하게 배치했습니다. 작은 브랜드가 가진 개성을 과하지 않게 보여주는 데 집중했습니다."
+            data-detail-image="img/detail-05.jpg">
+            <img src="img/thumb-05.jpg" alt="Cafe Identity" crossorigin="anonymous" />
+          </button>
+
+          <!-- 작품 06 ─────────────────────────────── -->
+          <button class="work-card" type="button"
+            data-title="Motion Archive"
+            data-desc="모션 그래픽 프로젝트를 카드형 피드로 정리한 포트폴리오입니다."
+            data-detail="짧은 영상과 정지 이미지를 함께 보여줄 수 있는 카드형 구조를 설계했습니다. 프로젝트별 콘셉트, 제작 도구, 결과물을 한 화면에서 빠르게 훑어볼 수 있습니다."
+            data-detail-image="img/detail-06.jpg">
+            <img src="img/thumb-06.jpg" alt="Motion Archive" crossorigin="anonymous" />
+          </button>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- 작품 상세 모달 -->
+    <div class="modal" id="workModal" aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <article class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal__close" type="button" aria-label="모달 닫기" data-close-modal>&times;</button>
+
+        <!-- 상세 이미지 영역 (세로 스크롤) -->
+        <div class="modal__image-wrap" id="modalImageWrap">
+          <img class="modal__image" id="modalImage" alt="" crossorigin="anonymous" />
+        </div>
+
+        <!-- 텍스트 영역 -->
+        <div class="modal__content">
+          <p class="modal__label">Project Detail</p>
+          <h3 id="modalTitle"></h3>
+          <p class="modal__desc" id="modalDesc"></p>
+          <div class="modal__scroll">
+            <p id="modalDetail"></p>
+            <p>
+              이 영역은 스크롤 가능한 상세 내용 영역입니다. 실제 포트폴리오에서는
+              작업 기간, 역할, 사용 기술, 문제 해결 과정, 결과 지표 등을 넣으면
+              좋습니다.
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>
